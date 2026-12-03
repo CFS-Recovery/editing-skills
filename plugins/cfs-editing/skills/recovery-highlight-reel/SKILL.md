@@ -31,6 +31,7 @@ Check these exist. On a team computer, tell the editor what's missing and ask be
 
 **Windows PC or Intel Mac** (mlx_whisper runs only on Apple Silicon):
 - **ffmpeg + ffprobe**: Windows `winget install -e --id Gyan.FFmpeg`, then restart Claude Code so it's on PATH. Intel Mac: `brew install ffmpeg`.
+- **Python** (Windows): `winget install -e --id Python.Python.3.12`, then restart Claude Code.
 - **Whisper**: `python -m pip install faster-whisper`. Use `WhisperModel("base.en", compute_type="int8")` for rough/full passes and `"small.en"` for short windowed passes, always with `word_timestamps=True` and the same `initial_prompt` the cutting method below uses. Save the same word list `[(start, end, word)]` as JSON so every later step works unchanged.
 - Windows: Claude Code runs commands in Git Bash. Use `python` where this file says `python3`.
 
