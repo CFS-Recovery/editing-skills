@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, initial-scale=1">
+<title>Recovery Interview Carousel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,500;0,600;0,700;0,800;0,900;1,500;1,700;1,800&display=swap" rel="stylesheet">
+
+<!-- =========================================================
+     CAROUSEL_DATA: replace this block per client
+     ========================================================= -->
+<script>
+window.CAROUSEL_DATA = {
+  "meta": {
+    "client_slug": "sean-f",
+    "client_name_full": "Sean F.",
+    "client_name_first": "Sean",
+    "pronouns": { "subject": "he", "possessive": "his", "object": "him" },
+    "youtube_full_story_url": "",
+    "handle": "@cfsrecovery"
+  },
+  "photos": {
+    "portrait_cutout": "../../../Sean F. Case Study /Sean Carousel - 2.jpg",
+    "portrait": "../../../Sean F. Case Study /Sean Carousel - 2.jpg",
+    "before_life": "../../../Sean F. Case Study /Sean Carousel - 3.jpg",
+    "coach_split": "../../../Sean F. Case Study /Sean Carousel - 4.jpg",
+    "lifestyle_1": "../../../Sean F. Case Study /Sean Carousel - 6.jpg",
+    "lifestyle_2": "../../../Sean F. Case Study /Sean Carousel - 7.jpg",
+    "lifestyle_3": "../../../Sean F. Case Study /Sean Carousel - 5.jpg",
+    "cta_photo": "../../../Sean F. Case Study /Sean Carousel - 7.jpg"
+  },
+  "slides": {
+    "1_hook": {
+      "before_quote": "I was stuck on the couch watching life pass me by.",
+      "after_quote": "Now I'm not just surviving anymore. I'm truly living again.",
+      "after_highlight": "surviving"
+    },
+    "2_intro": {
+      "name_upper": "SEAN'S STORY",
+      "demographics_line_1": "36-year-old dad, husband, provider.",
+      "demographics_line_2": "Active. Present. All in on life.",
+      "caption": "The couch became his world."
+    },
+    "3_before": {
+      "collapse_line": "Sean went from active, working full-time, and caring for his family to bedbound, exhausted, and unable to function normally.",
+      "collapse_highlights": ["Sean", "family", "bedbound"],
+      "transition_line": "His confidence, independence, and identity faded.",
+      "transition_underlines": ["confidence", "identity"]
+    },
+    "4_method": {
+      "eyebrow": "OTHER PROGRAMS GAVE HIM VIDEOS...",
+      "headline_pill": "CFS RECOVERY GAVE HIM",
+      "bullets": [
+        "A personalized plan",
+        "A coach he could message anytime",
+        "Weekly calls that met him where he was"
+      ],
+      "closing_line": "We used the Nervous System Health Assessment to track progress and make adjustments without trial and error.",
+      "closing_highlight": "Nervous System Health Assessment",
+      "closing_accent": "without trial and error"
+    },
+    "5_wins_full": {
+      "headline": "WINS SINCE JOINING",
+      "wins": [
+        { "text": "Regained confidence in his body", "highlight": "confidence" },
+        { "text": "Returned to supporting his family again" },
+        { "text": "No longer living in constant fear of symptoms" },
+        { "text": "Rebuilt energy and resilience", "highlight": "resilience" },
+        { "text": "Learned to embrace discomfort instead of fearing it" },
+        { "text": "Feels physically and mentally stronger than before illness", "highlight": "illness" },
+        { "text": "Shifted from survival mode to living fully" }
+      ]
+    },
+    "6_wins_refined": {
+      "headline": "WINS SINCE JOINING",
+      "wins": [
+        { "text": "Returned to supporting his family again", "highlight": "supporting" },
+        { "text": "No longer living in constant fear of symptoms", "highlight": "symptoms" },
+        { "text": "Rebuilt energy and resilience", "highlight": "resilience" },
+        { "text": "Feels physically and mentally stronger than before illness", "highlight": "illness" },
+        { "text": "Shifted from survival mode to living fully", "highlight": "fully" }
+      ]
+    },
+    "7_transformation": {
+      "quote": "I feel healthier, physically and mentally, than I did even before I got sick.",
+      "closer_line_1": "Sean was once starting to feel hopeless.",
+      "closer_line_2_pre": "Now he's living proof that",
+      "closer_highlight": "recovery is real."
+    },
+    "8_cta": {
+      "headline_1": "THIS ISN'T MAGIC...",
+      "headline_2": "IT'S SCIENCE, SUPPORT, AND STRUCTURE.",
+      "cta_line_1": "If you'd like to see if our system can help",
+      "cta_line_2": "you solve your symptoms, comment the word",
+      "cta_highlight": "READY",
+      "cta_line_3": "or watch Sean's full story on YouTube.",
+      "tagline_pill": "You Are Just One Mindshift Away From Thriving Health",
+      "stats": "3000+ Testimonials | 50+ Hours of Recovery Stories | 9.8 Client Satisfaction Score"
+    }
+  }
+};
+</script>
+
+<style>
+/* =========================================================
+   DESIGN TOKENS
+   ========================================================= */
+:root {
+  --brand-primary: #00A2FE;
+  --brand-cyan: #04BEFA;
+  --brand-light: #7DD3FC;
+  --brand-indigo: #6366F1;
+  --brand-deep: #051428;
+  --brand-navy-1: #0A1F3C;
+  --brand-navy-2: #0D2847;
+
+  --ink-primary: #FFFFFF;
+  --ink-soft: rgba(255,255,255,0.72);
+  --ink-muted: rgba(255,255,255,0.52);
+  --ink-faint: rgba(255,255,255,0.32);
+
+  --pill-gradient: linear-gradient(135deg, #00A2FE 0%, #04BEFA 50%, #7DD3FC 100%);
+  --pill-shadow:
+    0 4px 24px rgba(4,190,250,0.38),
+    0 0 0 1px rgba(255,255,255,0.10) inset,
+    0 1px 0 rgba(255,255,255,0.32) inset;
+
+  --photo-gradient: linear-gradient(135deg, rgba(4,190,250,0.75) 0%, rgba(0,162,254,0.45) 45%, rgba(99,102,241,0.30) 100%);
+  --photo-shadow:
+    0 28px 70px rgba(0,0,0,0.55),
+    0 0 60px rgba(4,190,250,0.18),
+    0 0 0 1px rgba(4,190,250,0.15) inset;
+
+  --whatsnext-bg: linear-gradient(135deg, rgba(4,190,250,0.16) 0%, rgba(99,102,241,0.10) 100%);
+  --whatsnext-border: rgba(4,190,250,0.38);
+
+  --grid-line: rgba(125,211,252,0.045);
+  --grid-size: 40px;
+
+  --slide-w: 1080px;
+  --slide-h: 1350px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  font-family: 'Montserrat', -apple-system, sans-serif;
+  background: #0a0a0a;
+  color: var(--ink-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  padding: 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px;
+}
+
+/* =========================================================
+   SLIDE CONTAINER
+   ========================================================= */
+.slide {
+  width: var(--slide-w);
+  height: var(--slide-h);
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #051428 0%, #0A1F3C 35%, #0D2847 70%, #0A1F3C 100%);
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+  color: var(--ink-primary);
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+/* Layer 1: radial glow top-right */
+.slide::before {
+  content: "";
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 820px 680px at 88% 12%, rgba(4,190,250,0.26) 0%, rgba(4,190,250,0.08) 35%, transparent 62%),
+    radial-gradient(ellipse 620px 620px at 12% 92%, rgba(0,162,254,0.18) 0%, rgba(0,162,254,0.06) 40%, transparent 68%),
+    radial-gradient(ellipse 1100px 500px at 50% 50%, rgba(125,211,252,0.08) 0%, transparent 70%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Layer 2: grid overlay */
+.slide::after {
+  content: "";
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+  background-position: center center;
+  z-index: 2;
+  pointer-events: none;
+  mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.25) 100%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0,0,0,0.95) 0%, rgba(0,0,0,0.6) 60%, rgba(0,0,0,0.25) 100%);
+}
+
+/* Vignette + bokeh layer */
+.slide .atmosphere {
+  position: absolute; inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  box-shadow: inset 0 0 160px rgba(5,12,25,0.7);
+}
+.slide .atmosphere::before,
+.slide .atmosphere::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(125,211,252,0.65) 0%, rgba(125,211,252,0.2) 30%, transparent 65%);
+  filter: blur(6px);
+}
+.slide .atmosphere::before { width: 22px; height: 22px; top: 18%; left: 66%; opacity: 0.7; }
+.slide .atmosphere::after  { width: 14px; height: 14px; top: 62%; left: 32%; opacity: 0.55; }
+
+/* Accent line at top */
+.slide .accent-line {
+  position: absolute;
+  top: 0; left: 50%; transform: translateX(-50%);
+  width: 62%; height: 1.5px;
+  z-index: 4;
+  background: linear-gradient(90deg, transparent 0%, rgba(4,190,250,0.40) 25%, rgba(125,211,252,0.55) 50%, rgba(4,190,250,0.40) 75%, transparent 100%);
+  filter: drop-shadow(0 0 6px rgba(4,190,250,0.35));
+}
+
+/* Header corner: @cfsrecovery */
+.slide .handle {
+  position: absolute;
+  top: 42px; right: 54px;
+  z-index: 10;
+  font-weight: 500;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  color: rgba(180,225,255,0.82);
+  text-shadow: 0 1px 12px rgba(4,190,250,0.25);
+}
+
+/* Footer corner: CFS Recovery logo */
+.slide .logo-wordmark {
+  position: absolute;
+  bottom: 46px; right: 54px;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--ink-primary);
+  font-weight: 800;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+}
+.slide .logo-wordmark .logo-glyph {
+  width: 28px; height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-cyan);
+  filter: drop-shadow(0 0 10px rgba(4,190,250,0.5));
+}
+.slide .logo-wordmark .logo-glyph svg {
+  width: 100%; height: 100%;
+}
+
+/* What's Next? pill */
+.slide .whats-next {
+  position: absolute;
+  bottom: 140px; left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  padding: 14px 38px;
+  border-radius: 40px;
+  background: var(--whatsnext-bg);
+  border: 1.5px solid var(--whatsnext-border);
+  color: var(--brand-light);
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.02em;
+  box-shadow:
+    0 4px 22px rgba(4,190,250,0.22),
+    inset 0 1px 0 rgba(255,255,255,0.10);
+  backdrop-filter: blur(4px);
+}
+
+/* Slide content wrapper */
+.slide .content {
+  position: relative;
+  z-index: 5;
+  height: 100%;
+  padding: 100px 72px 180px;
+  display: flex;
+  flex-direction: column;
+}
+.slide.no-whatsnext .content { padding-bottom: 120px; }
+
+/* =========================================================
+   HIGHLIGHT PILLS (gradient power-word boxes)
+   ========================================================= */
+.pill {
+  display: inline-block;
+  background: var(--pill-gradient);
+  color: #fff;
+  padding: 2px 16px;
+  border-radius: 8px;
+  box-shadow: var(--pill-shadow);
+  font-weight: inherit;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.pill-lg {
+  padding: 6px 22px;
+  border-radius: 12px;
+  font-size: 1.04em;
+}
+.pill-xl {
+  padding: 8px 26px;
+  border-radius: 14px;
+  font-size: 1.1em;
+}
+
+/* Underline flourish (slide 3 "confidence" and "identity") */
+.underline-flourish {
+  position: relative;
+  white-space: nowrap;
+}
+.underline-flourish::after {
+  content: "";
+  position: absolute;
+  left: -2px; right: -2px; bottom: -6px;
+  height: 5px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, rgba(4,190,250,0.15), rgba(4,190,250,0.85), rgba(4,190,250,0.15));
+  filter: drop-shadow(0 1px 3px rgba(4,190,250,0.4));
+}
+
+/* Gradient text */
+.gradient-text {
+  background: linear-gradient(135deg, #04BEFA 0%, #7DD3FC 50%, #ffffff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+/* =========================================================
+   PHOTO FRAMES
+   ========================================================= */
+.photo-frame {
+  display: inline-block;
+  padding: 3px;
+  border-radius: 22px;
+  background: var(--photo-gradient);
+  box-shadow: var(--photo-shadow);
+}
+.photo-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 19px;
+}
+.photo-frame.sm { width: 240px; height: 240px; }
+.photo-frame.md { width: 320px; height: 360px; }
+.photo-frame.lg { width: 440px; height: 500px; }
+
+.photo-cutout {
+  position: relative;
+  display: block;
+  filter: drop-shadow(0 24px 40px rgba(0,0,0,0.45)) drop-shadow(0 0 24px rgba(4,190,250,0.18));
+}
+.photo-cutout img { width: 100%; height: auto; display: block; }
+
+/* =========================================================
+   SLIDE 1 — HOOK
+   ========================================================= */
+.slide--hook .content {
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 130px;
+  padding-bottom: 130px;
+}
+.slide--hook .portrait-container {
+  width: 480px;
+  position: relative;
+  margin-bottom: 18px;
+}
+.slide--hook .portrait-container img { width: 100%; display: block; }
+.slide--hook .arrow-left {
+  position: absolute;
+  top: 40%; left: -120px;
+  transform: rotate(-12deg);
+  width: 92px; height: 92px;
+  color: var(--brand-cyan);
+  filter: drop-shadow(0 0 18px rgba(4,190,250,0.6));
+}
+.slide--hook .before-quote-card {
+  background: linear-gradient(135deg, #0081CC 0%, #00A2FE 45%, #04BEFA 100%);
+  border-radius: 22px;
+  padding: 32px 48px;
+  max-width: 860px;
+  text-align: center;
+  font-size: 44px;
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: 0.005em;
+  color: #fff;
+  box-shadow:
+    0 20px 60px rgba(0,130,210,0.45),
+    inset 0 1px 0 rgba(255,255,255,0.25),
+    inset 0 -2px 0 rgba(0,80,140,0.35);
+  margin-top: -58px;
+  margin-bottom: 80px;
+  position: relative;
+  z-index: 4;
+}
+.slide--hook .after-quote {
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1.26;
+  max-width: 900px;
+  color: #fff;
+  letter-spacing: 0.005em;
+}
+.slide--hook .after-quote .pill { font-style: italic; }
+
+/* =========================================================
+   SLIDE 2 — INTRO
+   ========================================================= */
+.slide--intro .content {
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 120px;
+}
+.slide--intro .eyebrow {
+  font-weight: 700;
+  font-size: 26px;
+  letter-spacing: 0.14em;
+  color: var(--ink-soft);
+  margin-bottom: 12px;
+}
+.slide--intro .name-headline {
+  font-weight: 900;
+  font-size: 96px;
+  line-height: 0.98;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 28px;
+  text-shadow: 0 4px 24px rgba(4,190,250,0.2);
+}
+.slide--intro .demo-line {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--ink-soft);
+  max-width: 820px;
+  margin-bottom: 8px;
+}
+.slide--intro .demo-line-2 { color: var(--ink-soft); margin-bottom: 24px; }
+.slide--intro .arrows-down {
+  display: flex; gap: 16px; justify-content: center; margin: 16px 0 20px;
+  color: rgba(255,255,255,0.7);
+}
+.slide--intro .arrows-down svg { width: 34px; height: 44px; }
+.slide--intro .portrait-wrap {
+  margin: 18px auto 22px;
+}
+.slide--intro .caption {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  text-align: center;
+  margin-top: 12px;
+}
+
+/* =========================================================
+   SLIDE 3 — BEFORE
+   ========================================================= */
+.slide--before .content {
+  padding-top: 110px;
+  align-items: center;
+}
+.slide--before .collapse-headline {
+  font-weight: 800;
+  font-size: 42px;
+  line-height: 1.22;
+  letter-spacing: 0.005em;
+  text-align: center;
+  max-width: 920px;
+  color: #fff;
+  margin-bottom: 36px;
+}
+.slide--before .photo-wrap { margin: 18px 0 34px; }
+.slide--before .transition-line {
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1.3;
+  text-align: center;
+  max-width: 880px;
+  color: #fff;
+  letter-spacing: 0.005em;
+}
+
+/* =========================================================
+   SLIDE 4 — METHOD
+   ========================================================= */
+.slide--method .content {
+  padding-top: 100px;
+  align-items: flex-start;
+}
+.slide--method .eyebrow {
+  font-weight: 700; font-style: italic;
+  font-size: 28px;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+  margin-bottom: 18px;
+  text-align: center;
+  width: 100%;
+}
+.slide--method .headline-pill {
+  display: inline-block;
+  font-size: 46px; font-weight: 900;
+  letter-spacing: 0.005em;
+  background: var(--pill-gradient);
+  color: #fff;
+  padding: 8px 26px;
+  border-radius: 14px;
+  box-shadow: var(--pill-shadow);
+  margin-bottom: 26px;
+  align-self: flex-start;
+}
+.slide--method ul.method-bullets {
+  list-style: none;
+  padding: 0 4px;
+  margin: 0 0 30px;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.32;
+  letter-spacing: 0.005em;
+}
+.slide--method ul.method-bullets li {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 12px;
+  color: #fff;
+}
+.slide--method ul.method-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 8px; top: 16px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--pill-gradient);
+  box-shadow: 0 0 12px rgba(4,190,250,0.65);
+}
+.slide--method .photo-wrap {
+  align-self: center;
+  margin-bottom: 28px;
+}
+.slide--method .closing-line {
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  font-weight: 800;
+  font-size: 30px;
+  line-height: 1.36;
+  text-align: left;
+  color: #fff;
+}
+
+/* =========================================================
+   SLIDE 5 / 6 — WINS
+   ========================================================= */
+.slide--wins .content {
+  padding-top: 90px;
+}
+.slide--wins .wins-title {
+  font-weight: 900;
+  font-size: 86px;
+  line-height: 1;
+  letter-spacing: -0.015em;
+  text-align: center;
+  margin-bottom: 36px;
+  text-shadow: 0 4px 24px rgba(4,190,250,0.2);
+}
+.slide--wins .photos-row {
+  display: flex;
+  justify-content: center;
+  gap: 26px;
+  margin-bottom: 24px;
+}
+.slide--wins.three-photos .photos-row .photo-frame { width: 260px; height: 260px; }
+.slide--wins.two-photos .photos-row .photo-frame { width: 320px; height: 330px; }
+.slide--wins .arrows-up {
+  display: flex;
+  justify-content: center;
+  gap: 220px;
+  color: rgba(255,255,255,0.7);
+  margin-bottom: 14px;
+}
+.slide--wins.three-photos .arrows-up { gap: 170px; }
+.slide--wins .arrows-up svg { width: 42px; height: 46px; }
+.slide--wins ul.wins-bullets {
+  list-style: none;
+  padding: 0 8px;
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  font-style: italic;
+  line-height: 1.36;
+  letter-spacing: 0.005em;
+}
+.slide--wins ul.wins-bullets li {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 8px;
+  color: #fff;
+}
+.slide--wins ul.wins-bullets li::before {
+  content: "";
+  position: absolute;
+  left: 8px; top: 16px;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--pill-gradient);
+  box-shadow: 0 0 10px rgba(4,190,250,0.55);
+}
+
+/* =========================================================
+   SLIDE 7 — TRANSFORMATION
+   ========================================================= */
+.slide--transform .content {
+  padding-top: 110px;
+  align-items: center;
+}
+.slide--transform .top-quote {
+  font-family: 'Montserrat', sans-serif;
+  font-style: italic;
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.34;
+  text-align: center;
+  max-width: 900px;
+  color: rgba(255,255,255,0.9);
+  margin-bottom: 28px;
+  letter-spacing: 0.005em;
+}
+.slide--transform .photo-wrap { margin-bottom: 34px; }
+.slide--transform .closer-block {
+  text-align: center;
+  font-weight: 900;
+  font-size: 42px;
+  line-height: 1.18;
+  max-width: 960px;
+  letter-spacing: 0.005em;
+}
+.slide--transform .closer-block .highlight {
+  color: var(--brand-cyan);
+  font-style: italic;
+}
+
+/* =========================================================
+   SLIDE 8 — CTA
+   ========================================================= */
+.slide--cta .content {
+  padding-top: 150px;
+  align-items: center;
+  justify-content: flex-start;
+}
+.slide--cta .headline-1 {
+  font-weight: 900;
+  font-size: 82px;
+  line-height: 1;
+  letter-spacing: -0.015em;
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 4px 20px rgba(4,190,250,0.22);
+}
+.slide--cta .headline-2 {
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 1.3;
+  text-align: center;
+  max-width: 820px;
+  color: var(--ink-soft);
+  margin-bottom: 68px;
+  letter-spacing: 0.01em;
+}
+.slide--cta .cta-body {
+  font-weight: 800;
+  font-size: 38px;
+  line-height: 1.28;
+  text-align: center;
+  max-width: 900px;
+  color: #fff;
+  letter-spacing: 0.005em;
+}
+.slide--cta .cta-body .pill { vertical-align: 2px; }
+.slide--cta .cta-body strong { color: var(--brand-light); }
+.slide--cta .tagline-pill {
+  margin-top: 72px;
+  display: inline-block;
+  padding: 20px 46px;
+  border-radius: 52px;
+  background: var(--pill-gradient);
+  color: #fff;
+  font-weight: 800;
+  font-size: 28px;
+  letter-spacing: 0.01em;
+  box-shadow:
+    0 12px 40px rgba(4,190,250,0.4),
+    inset 0 2px 0 rgba(255,255,255,0.32),
+    inset 0 -3px 0 rgba(0,80,140,0.25);
+}
+.slide--cta .stats-footer {
+  position: absolute;
+  bottom: 58px; left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  font-size: 20px;
+  font-weight: 500;
+  font-style: italic;
+  color: rgba(255,255,255,0.62);
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   DEV HELPER — slide label floating above each slide
+   ========================================================= */
+.slide-label {
+  width: var(--slide-w);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  color: #556677;
+  text-transform: uppercase;
+  padding: 0 8px 6px;
+}
+
+/* =========================================================
+   PRINT / SCREENSHOT
+   ========================================================= */
+@media print {
+  body { padding: 0; gap: 0; background: #fff; }
+  .slide-label { display: none; }
+  .slide { box-shadow: none; page-break-after: always; }
+}
+</style>
+</head>
+<body>
+
+<!-- =========================================================
+     Slides are rendered by JS at bottom of page
+     ========================================================= -->
+<div id="carousel-mount"></div>
+
+<!-- =========================================================
+     Renderer
+     ========================================================= -->
+<script>
+(function(){
+  const D = window.CAROUSEL_DATA;
+  const mount = document.getElementById("carousel-mount");
+
+  const SVG_ARROW_CURVED = `<svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M10 20 Q 50 10 85 50 Q 90 65 80 82" stroke="currentColor" stroke-width="5" stroke-linecap="round" fill="none"/>
+    <path d="M72 72 L82 84 L70 88" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>`;
+
+  const SVG_ARROW_DOWN = `<svg viewBox="0 0 32 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16 3 L16 35" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M6 27 L16 39 L26 27" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>`;
+
+  const SVG_ARROW_UP = `<svg viewBox="0 0 42 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M21 5 Q 5 20 8 42" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <path d="M3 14 L8 4 L18 8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </svg>`;
+
+  const SVG_LOGO_GLYPH = `<svg viewBox="0 0 24 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M18 2 Q 7 8 7 16 Q 7 24 18 30" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+    <path d="M15 8 Q 11 12 11 16 Q 11 20 15 24" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+  </svg>`;
+
+  function esc(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+
+  // Wrap specific words in a highlight pill within a sentence.
+  // Case-insensitive, matches first occurrence per word.
+  function highlightWords(sentence, words, wrapperClass="pill") {
+    if (!words || !words.length) return esc(sentence);
+    let result = esc(sentence);
+    words.forEach(w => {
+      if (!w) return;
+      const escW = esc(w);
+      const regex = new RegExp(`\\b(${escW.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})\\b`, "i");
+      result = result.replace(regex, `<span class="${wrapperClass}">$1</span>`);
+    });
+    return result;
+  }
+
+  // Highlight a single word/phrase with an underline flourish.
+  function underlineWords(sentence, words) {
+    if (!words || !words.length) return esc(sentence);
+    let result = esc(sentence);
+    words.forEach(w => {
+      if (!w) return;
+      const escW = esc(w);
+      const regex = new RegExp(`\\b(${escW.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})\\b`, "i");
+      result = result.replace(regex, `<span class="underline-flourish">$1</span>`);
+    });
+    return result;
+  }
+
+  function commonChrome(slideIndex, opts={}) {
+    const whatsNext = opts.whatsNext === false ? "" : `<div class="whats-next">What's Next?</div>`;
+    return `
+      <div class="atmosphere"></div>
+      <div class="accent-line"></div>
+      <div class="handle">${esc(D.meta.handle || "@cfsrecovery")}</div>
+      <div class="logo-wordmark">
+        <span class="logo-glyph">${SVG_LOGO_GLYPH}</span>
+        <span>CFS RECOVERY</span>
+      </div>
+      ${whatsNext}
+    `;
+  }
+
+  function wrapSlide(index, cls, innerHtml, opts={}) {
+    const chromeOpts = opts.noWhatsNext ? { whatsNext: false } : {};
+    const extra = opts.noWhatsNext ? "no-whatsnext" : "";
+    return `
+      <div class="slide-label">Slide ${index} / 8</div>
+      <section class="slide ${cls} ${extra}" data-slide="${index}">
+        ${commonChrome(index, chromeOpts)}
+        <div class="content">${innerHtml}</div>
+      </section>
+    `;
+  }
+
+  // ---------- Slide 1: Hook ----------
+  function renderSlide1() {
+    const s = D.slides["1_hook"];
+    const afterSentence = highlightWords(s.after_quote, [s.after_highlight]);
+    return wrapSlide(1, "slide--hook", `
+      <div class="portrait-container">
+        <svg class="arrow-left" viewBox="0 0 100 100">${SVG_ARROW_CURVED}</svg>
+        <div class="photo-cutout">
+          <img src="${esc(D.photos.portrait_cutout || D.photos.portrait)}" alt="${esc(D.meta.client_name_first)}">
+        </div>
+      </div>
+      <div class="before-quote-card">&ldquo;${esc(s.before_quote)}&rdquo;</div>
+      <div class="after-quote">&ldquo;${afterSentence}&rdquo;</div>
+    `, { noWhatsNext: true });
+  }
+
+  // ---------- Slide 2: Intro ----------
+  function renderSlide2() {
+    const s = D.slides["2_intro"];
+    return wrapSlide(2, "slide--intro", `
+      <div class="eyebrow">THIS IS</div>
+      <div class="name-headline">${esc(s.name_upper)}</div>
+      <div class="demo-line">${esc(s.demographics_line_1)}</div>
+      <div class="demo-line demo-line-2">${esc(s.demographics_line_2)}</div>
+      <div class="arrows-down">
+        <svg viewBox="0 0 32 44">${SVG_ARROW_DOWN}</svg>
+        <svg viewBox="0 0 32 44">${SVG_ARROW_DOWN}</svg>
+        <svg viewBox="0 0 32 44">${SVG_ARROW_DOWN}</svg>
+      </div>
+      <div class="portrait-wrap">
+        <div class="photo-frame md"><img src="${esc(D.photos.portrait)}" alt="${esc(D.meta.client_name_first)}"></div>
+      </div>
+      <div class="caption">${esc(s.caption)}</div>
+    `);
+  }
+
+  // ---------- Slide 3: Before ----------
+  function renderSlide3() {
+    const s = D.slides["3_before"];
+    const headline = highlightWords(s.collapse_line, s.collapse_highlights || []);
+    const transition = underlineWords(s.transition_line, s.transition_underlines || []);
+    return wrapSlide(3, "slide--before", `
+      <div class="collapse-headline">${headline}</div>
+      <div class="photo-wrap">
+        <div class="photo-frame md"><img src="${esc(D.photos.before_life)}" alt="Before"></div>
+      </div>
+      <div class="transition-line">${transition}</div>
+    `);
+  }
+
+  // ---------- Slide 4: Method ----------
+  function renderSlide4() {
+    const s = D.slides["4_method"];
+    const bullets = (s.bullets || []).map(b => `<li>${esc(b)}</li>`).join("");
+    const closingWords = [s.closing_highlight, s.closing_accent].filter(Boolean);
+    let closing = esc(s.closing_line);
+    if (s.closing_highlight) {
+      const r = new RegExp(`(${s.closing_highlight.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`, "i");
+      closing = closing.replace(r, `<span class="underline-flourish">$1</span>`);
+    }
+    if (s.closing_accent) {
+      const r = new RegExp(`(${s.closing_accent.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})`, "i");
+      closing = closing.replace(r, `<span style="color:#9FEEB0;font-weight:800;">$1</span>`);
+    }
+    return wrapSlide(4, "slide--method", `
+      <div class="eyebrow">${esc(s.eyebrow)}</div>
+      <div class="headline-pill">${esc(s.headline_pill)}</div>
+      <ul class="method-bullets">${bullets}</ul>
+      <div class="photo-wrap">
+        <div class="photo-frame lg" style="width:720px;height:340px;"><img src="${esc(D.photos.coach_split)}" alt="Client and coach"></div>
+      </div>
+      <div class="closing-line">${closing}</div>
+    `);
+  }
+
+  // ---------- Slide 5: Wins (full, 3 photos) ----------
+  function renderSlide5() {
+    const s = D.slides["5_wins_full"];
+    const photos = [D.photos.lifestyle_1, D.photos.lifestyle_2, D.photos.lifestyle_3].filter(Boolean);
+    const photosHtml = photos.map(p => `<div class="photo-frame"><img src="${esc(p)}" alt=""></div>`).join("");
+    const arrows = photos.map(() => `<svg viewBox="0 0 42 46">${SVG_ARROW_UP}</svg>`).join("");
+    const bullets = (s.wins || []).map(w => {
+      let text = esc(w.text);
+      if (w.highlight) {
+        const r = new RegExp(`\\b(${w.highlight.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})\\b`, "i");
+        text = text.replace(r, `<span class="pill">$1</span>`);
+      }
+      return `<li>${text}</li>`;
+    }).join("");
+    return wrapSlide(5, "slide--wins three-photos", `
+      <div class="wins-title">${esc(s.headline)}</div>
+      <div class="photos-row">${photosHtml}</div>
+      <div class="arrows-up">${arrows}</div>
+      <ul class="wins-bullets">${bullets}</ul>
+    `);
+  }
+
+  // ---------- Slide 6: Wins (refined, 2 photos) ----------
+  function renderSlide6() {
+    const s = D.slides["6_wins_refined"];
+    const photos = [D.photos.lifestyle_1, D.photos.lifestyle_2].filter(Boolean);
+    const photosHtml = photos.map(p => `<div class="photo-frame"><img src="${esc(p)}" alt=""></div>`).join("");
+    const arrows = photos.map(() => `<svg viewBox="0 0 42 46">${SVG_ARROW_UP}</svg>`).join("");
+    const bullets = (s.wins || []).map(w => {
+      let text = esc(w.text);
+      if (w.highlight) {
+        const r = new RegExp(`\\b(${w.highlight.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')})\\b`, "i");
+        text = text.replace(r, `<span class="pill">$1</span>`);
+      }
+      return `<li>${text}</li>`;
+    }).join("");
+    return wrapSlide(6, "slide--wins two-photos", `
+      <div class="wins-title">${esc(s.headline)}</div>
+      <div class="photos-row">${photosHtml}</div>
+      <div class="arrows-up">${arrows}</div>
+      <ul class="wins-bullets">${bullets}</ul>
+    `);
+  }
+
+  // ---------- Slide 7: Transformation ----------
+  function renderSlide7() {
+    const s = D.slides["7_transformation"];
+    return wrapSlide(7, "slide--transform", `
+      <div class="top-quote">&ldquo;${esc(s.quote)}&rdquo;</div>
+      <div class="photo-wrap">
+        <div class="photo-frame lg"><img src="${esc(D.photos.cta_photo || D.photos.lifestyle_2 || D.photos.portrait)}" alt="Recent"></div>
+      </div>
+      <div class="closer-block">
+        ${esc(s.closer_line_1)}<br>
+        ${esc(s.closer_line_2_pre)} <span class="highlight">${esc(s.closer_highlight)}</span>
+      </div>
+    `);
+  }
+
+  // ---------- Slide 8: CTA ----------
+  function renderSlide8() {
+    const s = D.slides["8_cta"];
+    return `
+      <div class="slide-label">Slide 8 / 8</div>
+      <section class="slide slide--cta no-whatsnext" data-slide="8">
+        <div class="atmosphere"></div>
+        <div class="accent-line"></div>
+        <div class="handle">${esc(D.meta.handle || "@cfsrecovery")}</div>
+        <div class="logo-wordmark">
+          <span class="logo-glyph">${SVG_LOGO_GLYPH}</span>
+          <span>CFS RECOVERY</span>
+        </div>
+        <div class="content">
+          <div class="headline-1">${esc(s.headline_1)}</div>
+          <div class="headline-2">${esc(s.headline_2)}</div>
+          <div class="cta-body">
+            ${esc(s.cta_line_1)}<br>
+            ${esc(s.cta_line_2)} <span class="pill pill-lg">${esc(s.cta_highlight)}</span><br>
+            ${esc(s.cta_line_3)}
+          </div>
+          <div class="tagline-pill">${esc(s.tagline_pill)}</div>
+        </div>
+        <div class="stats-footer">${esc(s.stats)}</div>
+      </section>
+    `;
+  }
+
+  mount.innerHTML =
+    renderSlide1() +
+    renderSlide2() +
+    renderSlide3() +
+    renderSlide4() +
+    renderSlide5() +
+    renderSlide6() +
+    renderSlide7() +
+    renderSlide8();
+})();
+</script>
+</body>
+</html>

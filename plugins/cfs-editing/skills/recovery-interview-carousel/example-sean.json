@@ -1,0 +1,89 @@
+{
+  "meta": {
+    "client_slug": "sean-f",
+    "client_name_full": "Sean F.",
+    "client_name_first": "Sean",
+    "pronouns": { "subject": "he", "possessive": "his", "object": "him" },
+    "youtube_full_story_url": "",
+    "handle": "@cfsrecovery"
+  },
+  "photos": {
+    "portrait_cutout": "../../../Sean F. Case Study /Sean Carousel - 1.jpg",
+    "portrait": "../../../Sean F. Case Study /Sean Carousel - 2.jpg",
+    "before_life": "../../../Sean F. Case Study /Sean Carousel - 3.jpg",
+    "coach_split": "../../../Sean F. Case Study /Sean Carousel - 4.jpg",
+    "lifestyle_1": "../../../Sean F. Case Study /Sean Carousel - 6.jpg",
+    "lifestyle_2": "../../../Sean F. Case Study /Sean Carousel - 7.jpg",
+    "lifestyle_3": "../../../Sean F. Case Study /Sean Carousel - 5.jpg",
+    "cta_photo": "../../../Sean F. Case Study /Sean Carousel - 7.jpg"
+  },
+  "slides": {
+    "1_hook": {
+      "before_quote": "I was stuck on the couch watching life pass me by.",
+      "after_quote": "Now I'm not just surviving anymore. I'm truly living again.",
+      "after_highlight": "surviving"
+    },
+    "2_intro": {
+      "name_upper": "SEAN'S STORY",
+      "demographics_line_1": "36-year-old dad, husband, provider.",
+      "demographics_line_2": "Active. Present. All in on life.",
+      "caption": "The couch became his world."
+    },
+    "3_before": {
+      "collapse_line": "Sean went from active, working full-time, and caring for his family to bedbound, exhausted, and unable to function normally.",
+      "collapse_highlights": ["Sean", "family", "bedbound"],
+      "transition_line": "His confidence, independence, and identity faded.",
+      "transition_underlines": ["confidence", "identity"]
+    },
+    "4_method": {
+      "eyebrow": "OTHER PROGRAMS GAVE HIM VIDEOS...",
+      "headline_pill": "CFS RECOVERY GAVE HIM",
+      "bullets": [
+        "A personalized plan",
+        "A coach he could message anytime",
+        "Weekly calls that met him where he was"
+      ],
+      "closing_line": "We used the Nervous System Health Assessment to track progress and make adjustments without trial and error.",
+      "closing_highlight": "Nervous System Health Assessment",
+      "closing_accent": "without trial and error"
+    },
+    "5_wins_full": {
+      "headline": "WINS SINCE JOINING",
+      "wins": [
+        { "text": "Regained confidence in his body", "highlight": "confidence" },
+        { "text": "Returned to supporting his family again" },
+        { "text": "No longer living in constant fear of symptoms" },
+        { "text": "Rebuilt energy and resilience", "highlight": "resilience" },
+        { "text": "Learned to embrace discomfort instead of fearing it" },
+        { "text": "Feels physically and mentally stronger than before illness", "highlight": "illness" },
+        { "text": "Shifted from survival mode to living fully" }
+      ]
+    },
+    "6_wins_refined": {
+      "headline": "WINS SINCE JOINING",
+      "wins": [
+        { "text": "Returned to supporting his family again", "highlight": "supporting" },
+        { "text": "No longer living in constant fear of symptoms", "highlight": "symptoms" },
+        { "text": "Rebuilt energy and resilience", "highlight": "resilience" },
+        { "text": "Feels physically and mentally stronger than before illness", "highlight": "illness" },
+        { "text": "Shifted from survival mode to living fully", "highlight": "fully" }
+      ]
+    },
+    "7_transformation": {
+      "quote": "I feel healthier, physically and mentally, than I did even before I got sick.",
+      "closer_line_1": "Sean was once starting to feel hopeless.",
+      "closer_line_2_pre": "Now he's living proof that",
+      "closer_highlight": "recovery is real."
+    },
+    "8_cta": {
+      "headline_1": "THIS ISN'T MAGIC...",
+      "headline_2": "IT'S SCIENCE, SUPPORT, AND STRUCTURE.",
+      "cta_line_1": "If you'd like to see if our system can help",
+      "cta_line_2": "you solve your symptoms, comment the word",
+      "cta_highlight": "READY",
+      "cta_line_3": "or watch Sean's full story on YouTube.",
+      "tagline_pill": "You Are Just One Mindshift Away From Thriving Health",
+      "stats": "3000+ Testimonials | 50+ Hours of Recovery Stories | 9.8 Client Satisfaction Score"
+    }
+  }
+}
