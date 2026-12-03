@@ -32,5 +32,11 @@ CFS Recovery is a health company. It helps people recover from chronic fatigue s
 - Never red as a design color. Success green #22C55E, amber #F59E0B, teal #14B8A6.
 - Calm and grounded. Like a recovered friend. No hype.
 
+## Footage
+- Shared footage lives in Google Drive: Shared drive "CFS Recovery Internal" > MARKETING > FOOTAGE REPO.
+- To find clips, search `00 START HERE/FOOTAGE CATALOG.csv` (one row per file: path, event, section, shot type, length, speaker, quote, tags, release). Then copy only the clips you need to the computer.
+- Never add, rename, cut or delete anything inside FOOTAGE REPO. Work on copies.
+- A clip with release "unchecked" is fine in a draft. List those clips in the delivery note so Miguel can clear them.
+
 ## Delivering
 - Never post, upload, schedule or message anyone. Finished work goes to the "For review" folder in Google Drive. Miguel approves and posts.
