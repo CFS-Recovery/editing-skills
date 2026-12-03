@@ -1,0 +1,23 @@
+# Skills and scripts only. Footage, audio, client photos and renders stay in Google Drive.
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.jpg
+*.jpeg
+*.heic
+*.png
+*.webp
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+.env*
+*.local*
+# iCloud and Finder duplicate copies ("name 2.json")
+* 2.*

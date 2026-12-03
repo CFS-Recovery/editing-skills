@@ -1,0 +1,16 @@
+{
+  "name": "cfs-recovery",
+  "owner": {
+    "name": "CFS Recovery"
+  },
+  "metadata": {
+    "description": "CFS Recovery's editing skills for the content team."
+  },
+  "plugins": [
+    {
+      "name": "cfs-editing",
+      "source": "./plugins/cfs-editing",
+      "description": "Testimonial highlight reels and recovery interview carousels, built the CFS Recovery way."
+    }
+  ]
+}
