@@ -2,13 +2,13 @@
 
 The editing skills read this file on a team computer. On Miguel's Mac they read `CFS-RECOVERY/CLAUDE.md` and `marketing/CLAUDE.md` instead. Those two files are the source of truth. When a rule there changes, change it here too, then run `tools/editing-skills-sync/sync.sh`.
 
-## Who we are
+## About CFS Recovery
 CFS Recovery is a health company. It helps people recover from chronic fatigue syndrome, long COVID, fibromyalgia and related conditions through nervous system retraining. Recovered clients are called Thrivers.
 
 ## Words on screen
 - Every quote, fact, age, place, number and timeframe comes from the client's own recordings or transcript. Never invent, reword or combine stories.
 - First names only. Never a surname.
-- Say "recovery system" for what we offer. Never "program" or "programme". Product names stay as they are: Recovery Academy, Recovery Academy Platinum, Recovery School, Recovery Foundations.
+- Say "recovery system" for what we offer. Never "program" or "programme". Product names stay as written: Recovery Academy, Recovery Academy Platinum, Recovery School, Recovery Foundations.
 - Say "adjustment period" or "flare-up", never "setback" or "relapse". "Progress cycles", never "linear recovery". "Mindshift", never "epiphany" or "aha moment". "Thrivers", never "graduates" or "alumni".
 - No catastrophic or triggering words, even in reassuring lines: kill, dead, death, dying, die, fatal, life-threatening, permanent damage, never recover.
 - No COVID, long COVID, coronavirus or vaccine in anything that may run as an ad. Say "post-viral".
