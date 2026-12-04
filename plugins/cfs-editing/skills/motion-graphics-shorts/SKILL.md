@@ -85,6 +85,7 @@ Miguel, Dec 3: "i don't want my talking face to be inside a box just have it ful
   - Sentence case, Montserrat 700, off-white #F8F9FA, 50 px, thin dark outline and soft shadow. No highlight, glow, colour change, pop or movement.
   - A phrase holds until the next one when the pause is under 1 s. Only a longer pause gets a soft fade.
   - A guarantee or claim in his audio now shows on screen. Flag it in the report: that short is organic only, never an ad.
+  - Leave these out of the caption (hold the phrase before, flag it): words that say Miguel had CFS, long COVID or another named condition; his own time in bed unless he says 8 months (then "8 months stuck in bed"; any other number, drop it); the trigger words in CLAUDE.md's Non-Negotiable Content Rules, "heart attack", and any line about not wanting to live; anything v2's FTC notes ban from the screen (drug names, doses, schedules, "off it soon" timelines); an unfinished last sentence. Lessons from the 58-reel rollout, Dec 4: `marketing/remotion-motion-graphics/batch/v4-rollout/REPORT.md`.
 
 ### Step 6. Build and check stills
 - Write `src/shorts/<slug>.tsx`, modelled on the reference builds. Cue times are seconds in the source. Export `composition = {id, component, frames}` and `Root.tsx` finds it. Edit only your own slug's files.
