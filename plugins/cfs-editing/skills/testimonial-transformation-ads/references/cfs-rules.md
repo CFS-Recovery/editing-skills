@@ -32,6 +32,15 @@ CFS Recovery is a health company. It helps people recover from chronic fatigue s
 - Never red as a design color. Success green #22C55E, amber #F59E0B, teal #14B8A6.
 - Calm and grounded. Like a recovered friend. No hype.
 
+## Captions
+Our viewers have brain fog, headaches and light sensitivity, so captions stay calm on every video except paid ads (Miguel, Dec 3, 2026).
+- Whole phrases that follow how the speaker talks, about 9 words at most, one or two lines. Never 1 to 3 words flashing by.
+- Sentence case, never ALL CAPS. Montserrat, plain off-white #F8F9FA.
+- No word-by-word highlight, no colour changes, no pop, bounce, scale or slide.
+- Hold a phrase through short pauses so nothing blinks on and off.
+- Same spot all video, never over a face. A soft dark shadow for contrast, no glow or bright boxes.
+- In Descript or CapCut: pick the plainest preset, then turn off word highlight and animation.
+
 ## Footage
 - Shared footage lives in Google Drive: Shared drive "CFS Recovery Internal" > MARKETING > FOOTAGE REPO.
 - To find clips, search `00 START HERE/FOOTAGE CATALOG.csv` (one row per file: path, event, section, shot type, length, speaker, quote, tags, release). Then copy only the clips you need to the computer.
