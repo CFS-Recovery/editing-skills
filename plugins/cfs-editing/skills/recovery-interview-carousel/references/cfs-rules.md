@@ -43,7 +43,8 @@ Our viewers have brain fog, headaches and light sensitivity, so captions stay ca
 
 ## Footage
 - Shared footage lives in Google Drive: Shared drive "CFS Recovery Internal" > MARKETING > FOOTAGE REPO.
-- To find clips, search `00 START HERE/FOOTAGE CATALOG.csv` (one row per file: path, event, section, shot type, length, speaker, quote, tags, release). Then copy only the clips you need to the computer.
+- To find clips, search `00 START HERE/FOOTAGE CATALOG.csv` (one row per file: path, event, section, shot type, length, speaker, quote, tags, description, framing, setting, light, mood, people, camera, issues, orientation, best_moment_s, preview, release).
+- Before downloading a clip, open its `preview` (a small jpg in `00 START HERE/Previews/` with 4 frames from the clip, left to right). Skip clips whose issues column says dark, blurry or shaky unless nothing else fits. Then copy only the clips you'll use to the computer.
 - Never add, rename, cut or delete anything inside FOOTAGE REPO. Work on copies.
 - A clip with release "unchecked" is fine in a draft. List those clips in the delivery note so Miguel can clear them.
 
