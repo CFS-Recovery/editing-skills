@@ -1,0 +1,35 @@
+# trailer-new-diagnosis source map (seconds in source.mp4)
+
+Shot cuts (scene > 0.2): 4.50 8.13 16.22 20.81 29.11 33.58 37.87 41.79 43.25 44.46 46.42 48.92 53.72 55.89 57.39 79.08
+Contact sheet: out/trailer-new-diagnosis-source-sheet.png (2 fps, 12 per row, row k starts at 6 x k s)
+
+Sentences:
+    0.00-  7.58 So you've been working on your nervous system for months, things have been moving forward, but then you walk out of a doctor's office with a new diagnosis.
+    8.24- 14.82 Maybe it's muscle activation, it's something with your thyroid, something with a long name that you might have not even heard of.
+   14.96- 16.08 And then your heart sinks in.
+   16.40- 23.34 Is this a second illness now layered on top of the thing I already have, which is CFS or maybe long COVID or fibromyalgia?
+   23.68- 25.80 How I've been doing this all for nothing.
+   26.14- 28.82 Is it my nervous system or is it something else?
+   29.22- 37.78 A new diagnosis doesn't erase all the work you've done on your nervous system and all the momentum you've made to improve that system in your body.
+   37.94- 44.66 Your doctors, they look after the medical side of things, things with biomarkers, things that actually show up on blood tests and scans.
+   45.12- 48.90 And your nervous system work keeps on going right alongside it.
+   48.94- 51.90 And there's one thing about appointments that almost everybody gets wrong.
+   51.90- 53.50 We're going to get to that in this video.
+   53.82- 59.40 And a lot of times the nervous system and these other diseases or illnesses can actually be very interlinked.
+   59.66- 62.92 There was one woman we worked with who ended up in the emergency room.
+   63.02- 70.04 She spent nights in the hospital and went through tests after tests with a lot of health anxiety on top of all of that.
+   70.26- 78.96 I mean, imagine having an already hypersensitive nervous system and then having to stay overnight in the hospital with a lot of stimulation, a lot of people running around.
+   79.12- 81.22 And in some cases, it can be very chaotic in there.
+   81.22- 83.24 But today she travels all over the world.
+   83.44- 89.60 She runs on the treadmill with her heart rate way up and no crashes or big symptom flare ups after that.
+   89.68- 98.74 There's a lot of other people who were dealing with the Crohn's disease, Epstein-Barr virus, thyroid issues, and they still were able to improve their lives to a level of complete functioning.
+   98.98-105.98 Many people are diagnosed with other things on top of CFS, which can make everything feel a lot more confusing than it really is.
+  106.12-109.72 And they're curious if nervous system work can even help with what you're dealing with.
+
+Candidate trailer ends (sentence end, then gap to the next word):
+  end  44.66  gap 0.46  "kers, things that actually show up on blood tests and scans."
+  end  48.90  gap 0.04  " your nervous system work keeps on going right alongside it."
+  end  51.90  gap 0.00  "e thing about appointments that almost everybody gets wrong."
+  end  53.50  gap 0.32  "We're going to get to that in this video."  <- points at the full video
+  end  59.40  gap 0.26  "ther diseases or illnesses can actually be very interlinked."
+  end  62.92  gap 0.10  "one woman we worked with who ended up in the emergency room."

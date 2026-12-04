@@ -13,8 +13,9 @@ This file is published by `tools/editing-skills-sync/sync.sh` from Miguel's comp
 | `carousel-journey-video` | A 2 minute animated video of a client's transformation carousel, plus the paid ad cuts |
 | `motion-graphics-shorts` | Miguel's talking-head shorts with full-screen motion graphics timed to his words |
 | `testimonial-transformation-ads` | 40 to 60 second ads where members tell their own transformation |
+| `youtube-trailer-reel` | A trailer reel under 60 seconds for one of Miguel's long-form YouTube videos: his opening, motion graphics instead of B-roll, calm captions, and the thumbnail with a comment CTA at the end |
 
-The last two use Remotion. Don't use them until Miguel tells you the Remotion license is set up for the team.
+The last three use Remotion. Don't use them until Miguel tells you the Remotion license is set up for the team.
 
 ## Install (once)
 
@@ -28,14 +29,14 @@ The last two use Remotion. Don't use them until Miguel tells you the Remotion li
    ```
 5. Restart Claude Code.
 
-Success looks like this: type `/cfs-editing` in Claude Code and all five skills show up.
+Success looks like this: type `/cfs-editing` in Claude Code and all six skills show up.
 
 The video skills also need Node.js, Python, ffmpeg and Google Chrome. You don't have to check them yourself. The first time you use a video skill, Claude runs its setup check and tells you what's missing. It asks before it installs anything.
 
 ## Use
 
 1. Make a working folder on your computer, outside Google Drive. Open Claude Code in it.
-2. Ask in plain words: "make the highlight reel for Anne", "journey video for Dana", or "motion graphics for the visual snow short".
+2. Ask in plain words: "make the highlight reel for Anne", "journey video for Dana", "motion graphics for the visual snow short", or "trailer for the new diagnosis video".
 3. Claude asks where the footage, slides or transcript are. Point it to the client's folder in Google Drive. It copies what it needs to your computer.
 4. When the work is done, Claude copies it to the "For review" folder in Drive. Miguel reviews it there.
 
