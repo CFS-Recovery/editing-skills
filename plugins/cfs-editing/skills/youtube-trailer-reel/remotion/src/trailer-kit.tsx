@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Freeze, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {C, FONT, M, prog, soft} from './brand';
+import {C, CAPTION_BOX, FONT, M, prog, soft} from './brand';
 import {partial, useT} from './primitives';
 import {HOOK_TEXT_S, MixedHeading, focus} from './kit';
 
@@ -54,7 +54,7 @@ export const TBackdrop: React.FC<{t: number; from: number; to: number; glowY?: n
 // the most natural point near its middle (after a comma, else before "and", "or", "with" and the like), never leaving
 // under 3 words on a side. A phrase holds through pauses under 1 s so nothing blinks, and fades softly (opacity only) only
 // around a longer silence. Bottom-anchored at y 1450: one or two lines, inside the safe zone (scene content stays above 1300).
-type Phrase = {text: string; s: number; e: number};
+export type Phrase = {text: string; s: number; e: number};
 const BREAK_HIGH = new Set(['and', 'but', 'or', 'which', 'that', 'with', 'because', 'so', 'then', 'when', 'while']);
 const BREAK_MID = new Set(['to', 'for', 'on', 'in', 'about', 'after', 'from', 'into', 'at', 'by']);
 const breakScore = (ws: Word[], i: number) => {
@@ -102,11 +102,12 @@ export const phrases = (words: Word[], maxWords = 9, maxChars = 52): Phrase[] =>
 	});
 };
 
-export const CaptionTrack: React.FC<{words: Word[]; bottom?: number; size?: number}> = ({words, bottom = CAPTION_BOTTOM, size = 50}) => {
+// list: optional phrases worked out by the caller (same look and timing rules), for a clause the splitter can't break well.
+export const CaptionTrack: React.FC<{words: Word[]; bottom?: number; size?: number; list?: Phrase[]}> = ({words, bottom = CAPTION_BOTTOM, size = 50, list: given}) => {
 	const frame = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const t = frame / fps;
-	const list = React.useMemo(() => phrases(words), [words]);
+	const list = React.useMemo(() => given ?? phrases(words), [words, given]);
 	const i = list.findIndex((p) => t >= p.s - 0.05 && t < p.e);
 	if (i < 0) return null;
 	const p = list[i];
@@ -121,13 +122,12 @@ export const CaptionTrack: React.FC<{words: Word[]; bottom?: number; size?: numb
 					fontFamily: FONT,
 					fontWeight: 700,
 					fontSize: size,
-					lineHeight: 1.25,
+					lineHeight: 1.4,
 					color: C.white,
 					opacity: fadeIn * fadeOut,
-					textShadow: `${outline(2.5)}, 0 2px 12px rgba(0,0,0,0.7)`,
 				}}
 			>
-				{p.text}
+				<span style={CAPTION_BOX}>{p.text}</span>
 			</div>
 		</div>
 	);

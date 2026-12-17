@@ -38,8 +38,11 @@ Our viewers have brain fog, headaches and light sensitivity, so captions stay ca
 - Sentence case, never ALL CAPS. Montserrat, plain off-white #F8F9FA.
 - No word-by-word highlight, no colour changes, no pop, bounce, scale or slide.
 - Hold a phrase through short pauses so nothing blinks on and off.
-- Same spot all video, never over a face. A soft dark shadow for contrast, no glow or bright boxes.
+- Same spot all video, never over a face. Contrast comes from a dark box behind the words (near-black, about 72%), on every video, ads included. Never outline the letters, and never an outline plus a box (Miguel, Dec 17, 2026). No glow, no bright boxes.
 - In Descript or CapCut: pick the plainest preset, then turn off word highlight and animation.
+
+## Music
+- When B-roll plays for more than 2 seconds between spoken clips or voiceover, raise the background music slightly (about 3 dB) for that stretch (Miguel, Dec 17, 2026).
 
 ## Footage
 - Shared footage lives in Google Drive: Shared drive "CFS Recovery Internal" > MARKETING > FOOTAGE REPO.

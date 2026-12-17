@@ -26,6 +26,7 @@ New ads live in `src/ads/<slug>.tsx`. Build them from `adkit.tsx`. `Root.tsx` pi
   - Competitor names and any knocking of another approach.
   - "Here's the thing".
 - **Music runs the whole video or not at all.** Miguel, Oct 30: "there's either music throughout the entire video or no music at all."
+  - B-roll with no voice for more than 2 seconds: the music comes up about 3 dB there, on a soft ramp (GLOBAL, Miguel, Dec 17, 2026).
   - A source clip with a music bed baked in is not usable unless the whole ad carries that bed. Check before cutting: 12a's opener (Pre-Call Overview), 12e's opener (daily-routine short) and the last 9 s of hardware-1 all have one, and it stops mid-ad.
   - Test: spectrogram the render under 1.5 kHz and look for a sustained low band that ends while he's still talking.
   - Licensed source: Envato Elements, registered to the project. The Storyblocks tracks on disk are out: that plan licensed Miguel personally, not CFS Recovery (Storyblocks, Apr 2025), and it lapsed in Jan 2026.
@@ -64,7 +65,7 @@ New ads live in `src/ads/<slug>.tsx`. Build them from `adkit.tsx`. `Root.tsx` pi
 - **The track.** Kennedy writes it from the Whisper word timings and saves it as `copy/<slug>-captions.json`. Generate `src/ads/<slug>.captions.ts` from it.
 - **Format.** Kennedy writes chunks of 2-4 words, 22 characters max. The kit's `Captions` joins them into calm lines.
   - Lines run up to 33 characters and never cross a pause or a new sentence.
-  - Sentence case, one steady white, a thin outline.
+  - Sentence case, one steady white, on a dark box behind the words (`CAPTION_BOX` in brand.ts). Never outline the letters, and never an outline plus a box (GLOBAL, Miguel, Dec 17, 2026: "always [put] the text box behind the text").
   - No pop, no word-by-word highlight; each line fades in over ~0.15 s and holds.
   - Miguel, Oct 30: the old uppercase pop-in captions with a blue moving word were "a little hard on the eyes for people with brain fog".
 - **The band.** Captions sit centred at y 905 (`CAP_Y`). Keep every graphic's text above ~850 so the band is always clear.

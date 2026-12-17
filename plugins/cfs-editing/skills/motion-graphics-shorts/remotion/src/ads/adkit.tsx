@@ -1,6 +1,6 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Freeze, getInputProps, Img, interpolate, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
-import {C, FONT, M, prog, soft} from '../brand';
+import {C, CAPTION_BOX, FONT, M, prog, soft} from '../brand';
 import {focus} from '../kit';
 
 // Shared pieces for the 1x1 booked-call ads (src/ads/<slug>.tsx). Lifted from the TwoPeople ad, which Miguel approved
@@ -353,15 +353,13 @@ export const Captions: React.FC<{captions: CapChunk[]; y?: number}> = ({captions
 				fontFamily: FONT,
 				fontWeight: 700,
 				fontSize: 46,
-				lineHeight: 1.2,
+				lineHeight: 1.4,
 				color: C.white,
 				whiteSpace: 'nowrap',
-				WebkitTextStroke: '5px rgba(13,13,13,0.85)',
-				paintOrder: 'stroke fill',
-				textShadow: '0 2px 12px rgba(0,0,0,0.75)',
 			}}
 		>
-			{line.text}
+			{/* GLOBAL (Miguel, Dec 17 2026): a dark box behind the words, no outline on the letters */}
+			<span style={CAPTION_BOX}>{line.text}</span>
 		</div>
 	);
 };
